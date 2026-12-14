@@ -1,0 +1,9 @@
+dist/
+node_modules/
+coverage/
+*.log
+.env*
+/*.json
+!/package.json
+!/package-lock.json
+!/tsconfig.json

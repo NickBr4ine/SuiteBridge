@@ -1,0 +1,14 @@
+{
+  "success": false,
+  "testResults": [
+    {
+      "name": "checkout.test.js",
+      "status": "failed",
+      "assertionResults": [
+        { "fullName": "Checkout removes expired coupons", "status": "passed" },
+        { "fullName": "Checkout calculates shipping", "status": "passed" },
+        { "fullName": "Checkout applies a coupon once", "status": "failed" }
+      ]
+    }
+  ]
+}
